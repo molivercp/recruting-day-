@@ -1,0 +1,77 @@
+ body {
+    
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .cor-cinza {
+    color: gray;
+ }
+
+ .tamanho {
+   background-color: black;
+    height: 400px;
+    width: 400px;
+    display: flex;
+   flex-direction: column;
+   align-self: center;
+   
+ }
+
+ .boasvindas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+ }
+
+ .comprar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 50px;
+
+ }
+
+ .transferir {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+ }
+
+ .btn {
+    width: 300px;
+    height: 60px;
+    background-color: blueviolet;
+    color: rgb(91, 85, 85);
+    font-size: larger;
+    border-radius: 10px;
+    
+ }
+
+ .btn-2 {
+    width: 300px;
+    height: 60px;
+    background-color: rgb(147, 118, 174);
+    color: rgb(241, 241, 241);
+    font-size: larger;
+    border-radius: 10px;
+ }
+
+ .card {
+    width: 250px;
+    height: 40px;
+    background-color: blueviolet;
+    border-radius: 10px;
+
+
+
+
+ }
+
+
